@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ludo with Math Dice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Ludo with Math Dice</h1>
+  <div id="board"></div>
+
+  <div id="controls">
+    <div id="dice">🎲</div>
+    <button onclick="rollDice()">Roll Dice</button>
+    <p id="question"></p>
+    <input type="text" id="answerInput" placeholder="Answer here" />
+    <button onclick="submitAnswer()">Submit Answer</button>
+  </div>
+
+  <div id="players">
+    <p>Current Player: <span id="currentPlayer">1</span></p>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
